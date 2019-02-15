@@ -1,1 +1,1 @@
-[TEST_LINK]
+[[TEST_LINK]]
